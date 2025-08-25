@@ -1,0 +1,107 @@
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.logo p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #82ae46;
+  margin: 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar ul li a,
+.dropdown-toggle {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 0;
+  background: none;
+  border: none;
+}
+
+.navbar ul li a:hover,
+.dropdown-toggle:hover {
+  color: #82ae46;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 200px;
+  background: #fff;        
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 100;
+  display: none;          
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  background: #f9f9f9;
+  color: #82ae46;
+}
+
+
+.dropdown.open .dropdown-menu {
+  display: block;          
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dropdown-menu {
+    position: relative;
+    width: 100%;
+    box-shadow: none;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1440px) {
+  .dropdown-menu {
+    width: 250px;
+    font-size: 15px;
+    padding: 8px 0;
+  }
+
+  .dropdown-menu li {
+    padding: 10px 15px;
+  }
+}

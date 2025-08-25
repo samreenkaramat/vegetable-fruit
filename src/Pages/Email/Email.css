@@ -1,0 +1,78 @@
+.email {
+  width: 100%;
+  padding: 60px 20px;
+  background: #f8f8f8;
+}
+.email-container {
+  display: flex;
+  flex-direction: row; 
+  align-items: center; 
+  gap: 30px;
+  background: #f8f8f8;
+  padding: 40px 30px;
+  max-width: 900px;
+  width: 100%;
+}
+
+.email-text {
+  display: flex;
+  flex-direction: column; 
+  gap: 10px; 
+  flex: 1;
+}
+
+.email-input {
+  display: flex;
+  flex: 1;
+}
+
+.email-input input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-right: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.email-input button {
+  padding: 12px 25px;
+  background: green;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .email-container {
+    flex-direction: column; 
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .email-text {
+    flex: none;
+  }
+
+  .email-text h2 {
+    font-size: 20px;
+  }
+
+  .email-input {
+    width: 100%;
+  }
+
+  .email-input input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .email-input button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
